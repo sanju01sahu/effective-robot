@@ -1,0 +1,31 @@
+﻿Effective Robot License
+
+Copyright (c) 2026 Effective Robot Developer
+All rights reserved.
+
+This license permits personal, educational, and other non-commercial use of the Software, and permits redistribution of the Software for non-commercial purposes, subject to the terms below. Any commercial use of the Software or of any derivative work requires a separate commercial license and payment of a fee to the Developer.
+
+1. Definitions
+   1.1 "Software" means the source code, binaries, documentation, and associated materials made available with this license.
+   1.2 "Developer" means the copyright holder identified above.
+   1.3 "Commercial Use" means use primarily intended for or directed toward commercial advantage or monetary compensation, including but not limited to sale, licensing, SaaS, paid services, or commercial distribution.
+   1.4 "Derivative Work" has the meaning set forth in applicable copyright law and includes modifications, adaptations, and works based upon the Software.
+
+2. Grant of License (Non-Commercial)
+   2.1 Subject to the terms of this license, the Developer grants you a non-exclusive, worldwide, non-transferable, revocable license to use, copy, modify, and distribute the Software solely for personal, educational, or other non-commercial purposes.
+
+3. Commercial Use and Derivative Works
+   3.1 Any Commercial Use of the Software, or any Commercial Use of a Derivative Work, requires a separate written commercial license from the Developer and payment of a fee.
+   3.2 You may not use the Software or any Derivative Work for Commercial Use without the prior written consent of the Developer.
+
+4. Redistribution
+   4.1 You may redistribute the Software for non-commercial purposes provided that you include this license text in any distribution and retain all copyright notices.
+
+5. No Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+6. Limitation of Liability
+   IN NO EVENT SHALL THE DEVELOPER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. Commercial License Requests
+   To obtain a commercial license, use the template in `LICENSE_COMMERCE.md` and contact the Developer at: sanju01.sahu@gmail.com

@@ -1,0 +1,45 @@
+﻿# Gradle
+.gradle/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keystores
+**/*.jks
+**/*.keystore
+keystore/
+
+# APK / AAB outputs
+**/*.apk
+**/*.aab
+
+# NDK
+.cxx/
+
+# Lint
+lint-results*.xml
+lint-results*.html
+
+# Kotlin
+.kotlin/
+
+# Testing
+**/test-results/
+
+# Misc
+captures/
+tmp-gradle/
